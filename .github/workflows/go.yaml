@@ -24,9 +24,9 @@ jobs:
           go-version-file: go.mod
           cache-dependency-path: go.sum
       - name: Run golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
       - name: Run golangci-lint on templates
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           working-directory: templates
       - name: Setup Task
